@@ -1,0 +1,819 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&display=swap');
+$bg:#1a1a1a;
+$panel:#2a2a2a;
+$panel-light:#333;
+$line:#444;
+$muted:#888;
+$text:#d4d4d4;
+$orange:#e8a000;
+$cyan:#00bfa5;
+
+:root {
+  font-family:'Rajdhani','Consolas','Courier New',monospace;
+  color:$text;
+  background:$bg;
+  font-synthesis:none
+}
+* {
+  box-sizing:border-box
+}
+body {
+  margin:0;
+  min-width:320px
+}
+a {
+  color:inherit;
+  text-decoration:none
+}
+.app-shell {
+  height:100vh;
+  overflow:hidden;
+  display:flex;
+  background:$bg
+}
+.sidebar {
+  width:254px;
+  height:100vh;
+  min-height:0;
+  overflow:hidden;
+  padding:30px 18px;
+  border-right:1px solid $line;
+  background:$panel;
+  display:flex;
+  flex-direction:column
+}
+.brand {
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin:0 12px 64px
+}
+.brand-mark {
+  color:$orange;
+  font-size:26px
+}
+.brand strong,.brand small {
+  display:block;
+  letter-spacing:2px
+}
+.brand strong {
+  font-size:16px;
+  font-weight:700
+}
+.brand small {
+  color:$muted;
+  font-size:10px;
+  margin-top:2px
+}
+nav {
+  display:grid;
+  gap:0
+}
+nav a {
+  padding:13px 14px;
+  color:$muted;
+  border-radius:0;
+  display:flex;
+  gap:12px;
+  align-items:center;
+  font-size:14px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  border-bottom:1px solid rgba(255,255,255,.05)
+}
+nav a.router-link-active {
+  color:$bg;
+  background:$orange
+}
+.nav-icon {
+  width:18px;
+  color:$orange;
+  text-align:center;
+  font-size:18px
+}
+nav a.router-link-active .nav-icon {
+  color:$bg
+}
+.sidebar-footer {
+  margin-top:0;
+  border-top:1px solid $line;
+  padding:20px 10px 0;
+  display:flex;
+  gap:10px;
+  color:$muted;
+  font-size:12px;
+  line-height:1.5
+}
+.language-toggle {
+  width:100%;
+  margin-top:auto;
+  margin-bottom:16px;
+  padding:9px 12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  border:1px solid $line;
+  border-radius:0;
+  background:transparent;
+  color:$muted;
+  font:600 12px 'Rajdhani';
+  letter-spacing:1px;
+  cursor:pointer;
+  transition:border-color .15s ease, background .15s ease, color .15s ease;
+}
+.language-toggle span:first-child {
+  color:$orange;
+}
+.language-toggle b {
+  color:$muted;
+  font-size:14px;
+  font-weight:600;
+  line-height:1;
+}
+.language-toggle:hover,
+.language-toggle:focus-visible {
+  border-color:$orange;
+  background:rgba($orange,.1);
+  color:$text;
+  outline:none;
+}
+.language-toggle:focus-visible {
+  box-shadow:0 0 0 2px rgba($orange,.25);
+}
+@media (max-width:760px) {
+  .language-toggle {
+    padding:9px 2px;
+    gap:3px;
+    font-size:10px;
+  }
+  .language-toggle b {
+    font-size:11px;
+  }
+}
+.status-dot {
+  display:inline-block;
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  background:$cyan;
+  box-shadow:0 0 8px $cyan;
+}
+.main-content {
+  flex:1;
+  min-width:0;
+  height:100vh;
+  overflow:hidden;
+}
+.topbar {
+  padding:30px 6vw 18px;
+  border-bottom:3px solid $orange;
+  background:$panel;
+  display:flex;
+  justify-content:space-between;
+  align-items:center
+}
+h1,h2,h3,h4,p {
+  margin:0
+}
+h1,h2,h3,h4 {
+  font-family:'Rajdhani'
+}
+h1 {
+  font-size:26px;
+  letter-spacing:2px;
+  text-transform:uppercase
+}
+.eyebrow {
+  display:block;
+  color:$orange;
+  font:700 11px 'Rajdhani';
+  letter-spacing:2px;
+  text-transform:uppercase;
+  margin-bottom:7px
+}
+.topbar-status {
+  color:$muted;
+  font-size:12px;
+  display:flex;
+  gap:8px;
+  align-items:center
+}
+.page {
+    height: calc(100vh - 50px);
+  max-width:1120px;
+  padding:54px 6vw 80px;
+  margin:auto
+}
+.hero {
+  min-height:275px;
+  border:1px solid $line;
+  background:$panel;
+  border-radius:0;
+  padding:38px 44px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  overflow:hidden
+}
+h2 {
+  font-size:48px;
+  line-height:.98;
+  letter-spacing:1px;
+  text-transform:uppercase
+}
+h2 em {
+  color:$orange;
+  font-style:normal
+}
+.hero p,.page-heading p {
+  max-width:500px;
+  margin-top:18px;
+  color:$muted;
+  line-height:1.7;
+  font-size:14px
+}
+.hero-orbit {
+  color:$orange;
+  font-size:130px;
+  opacity:.18;
+  transform:rotate(25deg)
+}
+.stats-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+  margin:18px 0 54px
+}
+.stat-card {
+  border:1px solid $line;
+  border-radius:0;
+  padding:20px 22px;
+  background:$panel
+}
+.stat-card strong {
+  font:700 34px 'Rajdhani';
+  display:block
+}
+.stat-card span {
+  color:$muted;
+  font-size:12px
+}
+.stat-orange strong {
+  color:$orange
+}
+.stat-blue strong {
+  color:$cyan
+}
+.stat-green strong {
+  color:#75ca98
+}
+.section-heading {
+  margin-bottom:18px
+}
+h3 {
+  font-size:28px;
+  text-transform:uppercase
+}
+.tool-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px
+}
+.tool-card {
+  padding:22px;
+  border:1px solid $line;
+  border-radius:0;
+  background:$panel;
+  display:flex;
+  gap:15px;
+  align-items:flex-start;
+  transition:.2s
+}
+.tool-card:hover {
+  border-color:$orange;
+  background:$panel-light;
+  transform:none
+}
+.tool-card>span {
+  color:$orange;
+  font-size:26px
+}
+.tool-card h4 {
+  font-size:21px;
+  text-transform:uppercase
+}
+.tool-card p {
+  color:$muted;
+  font-size:12px;
+  line-height:1.5;
+  margin-top:7px
+}
+.tool-card b {
+  margin-left:auto;
+  color:$orange;
+  font-size:20px
+}
+.page-heading {
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  margin-bottom:38px
+}
+.search-input {
+  background:$bg;
+  color:$text;
+  border:1px solid $line;
+  padding:13px 16px;
+  border-radius:0;
+  min-width:250px;
+  font:inherit
+}
+.empty-state {
+  border:1px dashed $line;
+  padding:70px 20px;
+  text-align:center;
+  color:$muted;
+  border-radius:0
+}
+.empty-state span {
+  color:$orange;
+  display:block;
+  font-size:40px;
+  margin-bottom:15px
+}
+.empty-state h3 {
+  color:$text;
+  margin-bottom:8px
+}
+.ore-toolbar {
+  display:flex;
+  align-items:center;
+  gap:0;
+  border:1px solid $line;
+  background:$panel;
+  margin-bottom:14px
+}
+.ore-toolbar button {
+  border:0;
+  border-right:1px solid $line;
+  background:transparent;
+  color:$muted;
+  padding:11px 17px;
+  font:600 13px 'Rajdhani';
+  text-transform:uppercase;
+  cursor:pointer
+}
+.ore-toolbar button.active,.ore-toolbar button:hover {
+  background:$orange;
+  color:$bg
+}
+.result-count {
+  margin-left:auto;
+  color:$muted;
+  font-size:12px;
+  padding:0 15px
+}
+.ore-layout {
+  display:grid;
+  grid-template-columns:minmax(260px,1fr) minmax(320px,1.4fr);
+  gap:14px;
+  align-items:start;
+  margin-bottom: 30px;
+}
+.ore-list,.ore-detail {
+  border:1px solid $line;
+  background:$panel
+}
+.ore-list {
+  max-height:none;
+  overflow-y:auto;
+  position:sticky;
+  top:20px;
+  scrollbar-color:$orange $bg;
+  scrollbar-width:thin
+}
+.ore-list::-webkit-scrollbar {
+  width:8px
+}
+.ore-list::-webkit-scrollbar-track {
+  background:$bg
+}
+.ore-list::-webkit-scrollbar-thumb {
+  background:$orange
+}
+.ore-row {
+  width:100%;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:14px 16px;
+  border:0;
+  border-bottom:1px solid $line;
+  background:transparent;
+  color:$text;
+  font:600 15px 'Rajdhani';
+  text-align:left;
+  cursor:pointer
+}
+.ore-row:hover,.ore-row.selected {
+  background:$panel-light
+}
+.ore-row.selected {
+  box-shadow:inset 3px 0 $orange
+}
+.ore-symbol {
+  color:$orange
+}
+.ore-name {
+  flex:1
+}
+.ore-method {
+  color:$muted;
+  font-size:11px;
+  text-transform:uppercase
+}
+.ore-detail {
+  padding:28px;
+  position:sticky;
+  top:20px;
+  height:calc(100vh - 430px);
+  max-height:calc(100vh - 430px);
+  overflow-y:auto;
+  scrollbar-color:$orange $bg;
+  scrollbar-width:thin
+}
+.ore-detail h3 {
+  font-size:36px;
+  margin-bottom:14px
+}
+.detail-tags {
+  display:flex;
+  gap:7px;
+  margin-bottom:30px
+}
+.detail-tags span {
+  border:1px solid $orange;
+  color:$orange;
+  padding:4px 9px;
+  font-size:11px;
+  text-transform:uppercase
+}
+.detail-block {
+  border-top:1px solid $line;
+  padding-top:18px
+}
+.detail-block label {
+  display:block;
+  color:$muted;
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  margin-bottom:14px
+}
+.location-list {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:8px
+}
+.location-list span {
+  border:1px solid $line;
+  padding:9px
+}
+.location-list b,.location-list small {
+  display:block
+}
+.location-list b {
+  font-size:14px
+}
+.location-list small {
+  color:$muted;
+  font-size:11px;
+  margin-top:3px
+}
+.external-link {
+  display:block;
+  color:$orange;
+  margin-top:24px;
+  font-size:13px
+}
+.compact {
+  padding:30px 15px
+}
+.compact span {
+  font-size:25px;
+  margin-bottom:8px
+}
+.compact h3 {
+  font-size:20px
+}
+.location-toolbar {
+  display:flex;
+  gap:12px;
+  margin-bottom:14px
+}
+.location-toolbar select,.location-methods button {
+  background:$panel;
+  color:$text;
+  border:1px solid $line;
+  padding:11px 14px;
+  font:600 13px 'Rajdhani';
+  text-transform:uppercase
+}
+.location-toolbar select {
+  min-width:190px
+}
+.location-methods {
+  display:flex
+}
+.location-methods button {
+  border-right:0;
+  cursor:pointer;
+  color:$muted
+}
+.location-methods button:last-child {
+  border-right:1px solid $line
+}
+.location-methods button.active,.location-methods button:hover {
+  background:$orange;
+  color:$bg
+}
+.location-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+  max-height:calc(100vh - 400px);
+  overflow-y:auto;
+  align-content:start;
+  scrollbar-color:$orange $bg;
+  scrollbar-width:thin
+}
+.location-card {
+  border:1px solid $line;
+  background:$panel;
+  padding:16px
+}
+.location-card-head {
+  display:flex;
+  justify-content:space-between;
+  color:$muted;
+  font-size:11px;
+  text-transform:uppercase
+}
+.location-type {
+  color:$orange
+}
+.location-card h3 {
+  font-size:24px;
+  margin:10px 0 14px
+}
+.location-minerals {
+  display:flex;
+  flex-wrap:wrap;
+  gap:5px
+}
+.location-minerals span {
+  padding:3px 7px;
+  border:1px solid $line;
+  color:$text;
+  font-size:12px
+}
+.location-card-foot {
+  display:flex;
+  justify-content:space-between;
+  border-top:1px solid $line;
+  margin-top:16px;
+  padding-top:10px;
+  color:$muted;
+  font-size:11px
+}
+@media (max-width:760px) {
+.sidebar {
+    width:64px;
+    padding:22px 8px
+  }
+.brand div,nav a:not(.router-link-active)::after,nav a {
+    font-size:0
+  }
+.brand {
+    margin:0 10px 55px
+  }
+nav a {
+    justify-content:center;
+    padding:14px 5px
+  }
+.nav-icon {
+    font-size:18px
+  }
+.sidebar-footer {
+    display:none
+  }
+.topbar {
+    padding:24px 22px 16px
+  }
+.page {
+    max-height: calc(100vh - 450px);
+    padding:28px 22px 50px
+  }
+h2 {
+    font-size:38px
+  }
+.hero {
+    padding:28px
+  }
+.hero-orbit {
+    display:none
+  }
+.stats-grid,.tool-grid {
+    grid-template-columns:1fr
+  }
+.page-heading {
+    height: calc(100vh - 50px);
+    display:block
+  }
+.search-input {
+    margin-top:20px;
+    width:100%
+  }
+.ore-toolbar {
+    overflow:auto
+  }
+.ore-layout,.location-grid {
+    grid-template-columns:1fr
+  }
+.ore-list,.ore-detail {
+    position:static;
+    height:auto;
+    max-height:none!important;
+    overflow:visible
+  }
+.ore-detail {
+    order:-1
+  }
+.location-list {
+    grid-template-columns:1fr
+  }
+}
+.refining-select {
+  min-width:230px
+}
+.refining-summary {
+  display:flex;
+  align-items:center;
+  gap:16px;
+  border:1px solid $line;
+  background:$panel;
+  padding:18px 22px;
+  margin-bottom:14px
+}
+.refining-summary .ore-symbol {
+  font-size:30px
+}
+.refining-summary strong,.refining-summary small {
+  display:block
+}
+.refining-summary strong {
+  font-size:22px
+}
+.refining-summary small {
+  color:$muted;
+  font-size:12px;
+  margin-top:3px
+}
+.refining-page {
+  overflow:hidden
+}
+.refining-table {
+  border:1px solid $line;
+  background:$panel;
+  overflow-y:auto;
+  scrollbar-color:$orange $bg;
+  scrollbar-width:thin
+}
+.refining-row {
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  gap:15px;
+  align-items:center;
+  padding:13px 18px;
+  border-bottom:1px solid $line;
+  font-size:14px
+}
+.refining-row:last-child {
+  border-bottom:0
+}
+.refining-row b {
+  color:#75ca98;
+  text-align:right
+}
+.refining-row b.negative {
+  color:#d46b58
+}
+.refining-head {
+  color:$muted;
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:1px
+}
+.price-summary {
+  margin-left:auto;
+  text-align:right;
+  border-left:1px solid $line;
+  padding-left:22px
+}
+.price-summary strong {
+  color:$orange;
+  font-size:18px
+}
+.refining-table {
+  margin-bottom:30px
+}
+
+.ore-filter-panel {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 10px;
+  padding: 12px;
+  margin-bottom: 8px;
+  border: 1px solid $line;
+  background: $panel;
+}
+
+.ore-filter-panel > input {
+  grid-column: span 6;
+  min-width: 0;
+  width: 100%;
+  padding: 9px 11px;
+  border: 1px solid $line;
+  background: $bg;
+  color: $text;
+  font: 14px 'Rajdhani';
+}
+
+.filter-group {
+  grid-column: span 4;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+
+.filter-group > span {
+  width: 100%;
+  color: $muted;
+  margin-right: 3px;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.filter-group button {
+  padding: 7px 9px;
+  border: 1px solid $line;
+  background: transparent;
+  color: $muted;
+  font: 600 11px 'Rajdhani';
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.filter-group button.active,
+.filter-group button:hover {
+  border-color: $orange;
+  background: $orange;
+  color: $bg;
+}
+
+.filter-group .direction-button {
+  min-width: 26px;
+  color: $orange;
+}
+
+@media (max-width: 760px) {
+  .ore-filter-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .ore-filter-panel > input,
+  .filter-group {
+    grid-column: span 1;
+  }
+}
+.ores-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.ores-page .ore-layout {
+  flex: 1;
+  min-height: 0;
+  margin-bottom: 30px;
+}
+
+.ores-page .ore-list,
+.ores-page .ore-detail {
+  height: 100%;
+  max-height: none;
+}
+
+@media (max-width: 760px) { .ores-page { height: auto; display: block; } .ores-page .ore-layout { margin-bottom: 30px; } .ores-page .ore-list, .ores-page .ore-detail { height: auto; } }
+

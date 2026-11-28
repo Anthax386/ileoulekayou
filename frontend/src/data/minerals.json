@@ -1,0 +1,1501 @@
+{
+    "Agricium" : {
+        "zones" : {
+            "Stanton" : { 
+                "asteroides" : [
+                    "CRU-L5",
+                    "ARC-L3",
+                    "MIC-L4",
+                    "Yela Belt"
+                ],
+                "planettes" : [
+                    "Cellin",
+                    "Yela",
+                    "Daymar"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Pyro Asteroid Cluster"
+                ],
+                "planettes" : [
+                    "Terminus",
+                    "Vuur"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "3885",
+            "2Cluster" : "7770",
+            "3Cluster" : "11655",
+            "4Cluster" : "15540",
+            "5Cluster" : "19425"
+        },
+        "Raryty" : {
+            "FR" : "Inhabituel",
+            "EN" : "Uncommon"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/agricium/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/agricium/tab/refineries/",
+        "needed refining" : true
+    },
+    "Aluminium" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "ARC-L1",
+                    "ARC-L2",
+                    "CRU-L4",
+                    "HUR-L1",
+                    "HUR-L2",
+                    "HUR-L4",
+                    "HUR-L5",
+                    "MIC-L1",
+                    "MIC-L2",
+                    "MIC-L5",
+                    "Aaron Halo"
+                ],
+                "planettes" : [
+                    "Hurston",
+                    "Aberdeen",
+                    "Arial",
+                    "Ita",
+                    "Magda"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : []
+            },
+            "Nyx" : {
+                "asteroides" : [
+                    "Keeger Belt",
+                    "Glaciem Ring"
+                ],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "4285",
+            "2Cluster" : "8570",
+            "3Cluster" : "12855",
+            "4Cluster" : "17140",
+            "5Cluster" : "21425",
+            "6Cluster" : "25710"
+        },
+        "Raryty" : {
+            "FR" : "Commun",
+            "EN" : "Common"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/aluminum/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/aluminum/tab/refineries/",
+        "needed refining" : true
+    },
+    "Aphorite" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Hurston",
+                    "Arial",
+                    "Aberdeen",
+                    "Magda",
+                    "Ita",
+                    "Cellin",
+                    "Daymar",
+                    "Yela",
+                    "Lyria",
+                    "MicroTech",
+                    "Calliope",
+                    "Clio",
+                    "Euterpe",
+                    "Wala",
+                    "Hathor Event"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Pyro I",
+                    "Pyro IV",
+                    "Monox",
+                    "Bloom",
+                    "Terminus",
+                    "Fuego",
+                    "Ignis",
+                    "Vatra",
+                    "Adir",
+                    "Fairo",
+                    "Vuur"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Hand",
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/aphorite/tab/locations_buying/",
+        "needed refining" : false
+    },
+    "Aslarite" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "Aaron Halo",
+                    "ARC-L5",
+                    "CRU-L4",
+                    "MIC-L4"
+                ],
+                "planettes" : [
+                    "Ita",
+                    "Magda"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : [
+                    "Fuego",
+                    "Vuur"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "3840",
+            "2Cluster" : "7680",
+            "3Cluster" : "11520",
+            "4Cluster" : "15360",
+            "5Cluster" : "19200"
+        },
+        "Raryty" : {
+            "FR" : "Inhabituel",
+            "EN" : "Uncommon"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/aslarite/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/aslarite/tab/refineries/",
+        "needed refining" : false
+    },
+    "Beradom" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Hurston",
+                    "Aberdeen",
+                    "Arial",
+                    "Magda",
+                    "Cellin",
+                    "Daymar",
+                    "Yela",
+                    "Wala",
+                    "Lyria",
+                    "Calliope",
+                    "Clio",
+                    "Euterpe"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Pyro I",
+                    "Bloom",
+                    "Ignis",
+                    "Vatra",
+                    "Adir",
+                    "Fairo"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Hand",
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/beradom/tab/locations_buying/",
+        "needed refining" : false
+    },
+    "Beryl" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "Aaron Halo",
+                    "ARC-L3",
+                    "CRU-L5",
+                    "MIC-L4"
+                ],
+                "planettes" : [
+                    "Wala"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : []
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "3540",
+            "2Cluster" : "7080",
+            "3Cluster" : "10620",
+            "4Cluster" : "14160"
+        },
+        "Raryty" : {
+            "FR" : "Rare",
+            "EN" : "Rare"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/beryl/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/beryl/tab/refineries/",
+        "needed refining" : true
+    },
+    "Bexalite" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "CRU-L1",
+                    "CRU-L2",
+                    "HUR-L3"
+                ],
+                "planettes" : []
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : [
+                    "Vuur",
+                    "Fairo",
+                    "Fuego"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [
+                     "Keeger Belt",
+                     "Glaciem Ring"
+                ],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "3600",
+            "2Cluster" : "7200",
+            "3Cluster" : "10800",
+            "4Cluster" : "14400"
+        },
+        "Raryty" : {
+            "FR" : "Rare",
+            "EN" : "Rare"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/bexalite/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/bexalite/tab/refineries/",
+        "needed refining" : true
+    },
+    "Borase" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "HUR-L1",
+                    "HUR-L4",
+                    "HUR-L5"
+                ],
+                "planettes" : []
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : [
+                    "Adir",
+                    "Bloom",
+                    "Fuego",
+                    "Pyro IV"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "3570",
+            "2Cluster" : "7140",
+            "3Cluster" : "10710",
+            "4Cluster" : "14280"
+        },
+        "Raryty" : {
+            "FR" : "Rare",
+            "EN" : "Rare"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/borase/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/borase/tab/refineries/",
+        "needed refining" : true
+    },
+    "Carinite" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Daymar"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [],
+                "planettes" : []
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Hand",
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/carinite/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/carinite/tab/refineries/",
+        "needed refining" : false
+    },
+    "Copper" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "Aaron Halo",
+                    "ARC-L3",
+                    "ARC-L5",
+                    "CRU-L1",
+                    "CRU-L2",
+                    "CRU-L4",
+                    "CRU-L5",
+                    "MIC-L3",
+                    "MIC-L4"
+                ],
+                "planettes" : [
+                    "Clio",
+                    "Euterpe",
+                    "Lyria"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Akiro Cluster",
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : [
+                    "Pyro I",
+                    "Pyro IV",
+                    "Terminus"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [
+                    "Yela Ring"
+                ],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "4240",
+            "2Cluster" : "8480",
+            "3Cluster" : "12720",
+            "4Cluster" : "16960",
+            "5Cluster" : "21200",
+            "6Cluster" : "25440"
+        },
+        "Raryty" : {
+            "FR" : "Commun",
+            "EN" : "Common"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/copper/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/copper/tab/refineries/",
+        "needed refining" : true
+    },
+    "Corundum" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "ARC-L1",
+                    "ARC-L2",
+                    "ARC-L4",
+                    "CRU-L3",
+                    "HUR-L1",
+                    "HUR-L2",
+                    "HUR-L4",
+                    "HUR-L5",
+                    "MIC-L1",
+                    "MIC-L2",
+                    "MIC-L5"
+                ],
+                "planettes" : [
+                    "Aberdeen",
+                    "Arial"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : []
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "4225",
+            "2Cluster" : "8450",
+            "3Cluster" : "12675",
+            "4Cluster" : "16900",
+            "5Cluster" : "21125",
+            "6Cluster" : "25350"
+        },
+        "Raryty" : {
+            "FR" : "Commun",
+            "EN" : "Common"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/corundum/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/corundum/tab/refineries/",
+        "needed refining" : true
+    },
+    "Dolivine" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Arial",
+                    "Aberdeen",
+                    "Magda",
+                    "Ita",
+                    "Cellin",
+                    "Daymar",
+                    "Yela",
+                    "Wala",
+                    "Lyria",
+                    "Calliope",
+                    "Clio",
+                    "Euterpe",
+                    "Hurston",
+                    "ArcCorp",
+                    "MicroTech"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Pyro I",
+                    "Monox",
+                    "Bloom",
+                    "Pyro IV",
+                    "Terminus",
+                    "Ignis",
+                    "Vatra",
+                    "Adir",
+                    "Fairo",
+                    "Fuego",
+                    "Vuur"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Nyx I",
+                    "Nyx II",
+                    "Nyx III",
+                    "Delamar"
+                ]
+            }
+        },
+        "Mining Method" : "Hand",
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/dolivine/tab/locations_buying/",
+        "needed refining" : false
+    },
+    "Feynmaline" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Aberdeen",
+                    "Arial",
+                    "Magda",
+                    "Ita",
+                    "Daymar",
+                    "Cellin"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Pyro IV",
+                    "Ignis",
+                    "Fuego",
+                    "Terminus"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Hand",
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/feynmaline/tab/locations_buying/",
+        "needed refining" : false
+    },
+    "Glacosite" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Aberdeen",
+                    "Arial",
+                    "Magda",
+                    "Ita",
+                    "Cellin",
+                    "Daymar",
+                    "MicroTech",
+                    "Calliope",
+                    "Clio",
+                    "Euterpe",
+                    "Yela"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Monox",
+                    "Bloom",
+                    "Vatra",
+                    "Adir",
+                    "Vuur"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Hand",
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/glacosite/tab/locations_buying/",
+        "needed refining" : false
+    },
+    "Gold" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "ARC-L5",
+                    "CRU-L4",
+                    "MIC-L3"
+                ],
+                "planettes" : []
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : [
+                    "Fairo",
+                    "Ignis",
+                    "Terminus",
+                    "Vatra"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "3585",
+            "2Cluster" : "7170",
+            "3Cluster" : "10755",
+            "4Cluster" : "14340"
+        },
+        "Raryty" : {
+            "FR" : "Rare",
+            "EN" : "Rare"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/gold/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/gold/tab/refineries/",
+        "needed refining" : true
+    },
+    "Hadanite" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Arial",
+                    "Aberdeen",
+                    "Magda",
+                    "Ita",
+                    "Cellin",
+                    "Daymar",
+                    "Yela",
+                    "Lyria",
+                    "Calliope",
+                    "Clio",
+                    "Euterpe",
+                    "Hurston",
+                    "ArcCorp",
+                    "MicroTech"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Pyro I",
+                    "Monox",
+                    "Bloom",
+                    "Pyro IV",
+                    "Terminus",
+                    "Ignis",
+                    "Vatra",
+                    "Adir",
+                    "Fairo",
+                    "Fuego",
+                    "Vuur"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Nyx I",
+                    "Nyx II",
+                    "Nyx III",
+                    "Delamar"
+                ]
+            }
+        },
+        "Mining Method" : "Hand",
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/hadanite/tab/locations_buying/",
+        "needed refining" : false
+    },
+    "Hephaestanite" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "ARC-L1",
+                    "ARC-L2",
+                    "ARC-L4",
+                    "CRU-L3",
+                    "HUR-L1",
+                    "HUR-L2",
+                    "HUR-L4",
+                    "HUR-L5",
+                    "MIC-L1",
+                    "MIC-L2",
+                    "MIC-L5"
+                ],
+                "planettes" : [
+                    "Arial",
+                    "Calliope",
+                    "MicroTech"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : [
+                    "Monox",
+                    "Vuur"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "4180",
+            "2Cluster" : "8360",
+            "3Cluster" : "12540",
+            "4Cluster" : "16720",
+            "5Cluster" : "20900",
+            "6Cluster" : "25080"
+        },
+        "Raryty" : {
+            "FR" : "Commun",
+            "EN" : "Common"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/hephaestanite/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/hephaestanite/tab/refineries/",
+        "needed refining" : true
+    },
+    "Ice" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "Aaron Halo",
+                    "ARC-L3",
+                    "ARC-L5",
+                    "HUR-L3",
+                    "MIC-L3",
+                    "MIC-L4"
+                ],
+                "planettes" : [
+                    "Calliope",
+                    "Clio",
+                    "Euterpe",
+                    "MicroTech"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Akiro Cluster",
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : [
+                    "Terminus"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [
+                    "Glaciem Ring",
+                    "Keeger Belt",
+                    "Yela Ring"
+                ],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "4300",
+            "2Cluster" : "8600",
+            "3Cluster" : "12900",
+            "4Cluster" : "17200",
+            "5Cluster" : "21500",
+            "6Cluster" : "25800"
+        },
+        "Raryty" : {
+            "FR" : "Commun",
+            "EN" : "Common"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/raw-ice/tab/locations_buying/",
+        "needed refining" : false
+    },
+    "Iron" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "Aaron Halo",
+                    "ARC-L3",
+                    "ARC-L5",
+                    "CRU-L1",
+                    "CRU-L2",
+                    "CRU-L4",
+                    "CRU-L5",
+                    "HUR-L3",
+                    "MIC-L3",
+                    "MIC-L4"
+                ],
+                "planettes" : [
+                    "Calliope",
+                    "Lyria",
+                    "MicroTech",
+                    "Wala"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Akiro Cluster",
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : [
+                    "Adir",
+                    "Bloom",
+                    "Fairo",
+                    "Fuego",
+                    "Monox",
+                    "Pyro I",
+                    "Pyro IV",
+                    "Vatra",
+                    "Vuur"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [
+                    "Glaciem Ring",
+                    "Keeger Belt",
+                    "Yela Ring"
+                ],
+                "planettes" : []
+            }
+        }, 
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "4270",
+            "2Cluster" : "8540",
+            "3Cluster" : "12810",
+            "4Cluster" : "17080",
+            "5Cluster" : "21350",
+            "6Cluster" : "25620"
+        },
+        "Raryty" : {
+            "FR" : "Commun",
+            "EN" : "Common"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/iron/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/iron/tab/refineries/",
+        "needed refining" : true
+    },
+    "Janalite" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Hurston",
+                    "Arial",
+                    "Aberdeen",
+                    "Magda",
+                    "Ita",
+                    "Cellin",
+                    "Daymar",
+                    "Wala",
+                    "Lyria",
+                    "MicroTech",
+                    "Calliope",
+                    "Clio",
+                    "Euterpe"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Pyro I",
+                    "Bloom",
+                    "Terminus"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Hand",
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/janalite/tab/locations_buying/",
+        "needed refining" : false
+    },
+    "Laranite" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "HUR-L1",
+                    "HUR-L4",
+                    "HUR-L5"
+                ],
+                "planettes" : [
+                    "Lyria",
+                    "Wala"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Pyro IV"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "3825",
+            "2Cluster" : "7650",
+            "3Cluster" : "11475",
+            "4Cluster" : "15300",
+            "5Cluster" : "19125"
+        },
+        "Raryty" : {
+            "FR" : "Inhabituel",
+            "EN" : "Uncommon"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/laranite/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/laranite/tab/refineries/",
+        "needed refining" : true
+    },
+    "Lindinium" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [],
+                "planettes" : []
+            },
+            "Pyro" : {
+                "asteroides" : [],
+                "planettes" : []
+            },
+            "Nyx" : {
+                "asteroides" : [
+                    "Glaciem Ring",
+                    "Keeger Belt"
+                ],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "3400",
+            "2Cluster" : "6800",
+            "3Cluster" : "10200"
+        },
+        "Raryty" : {
+            "FR" : "Épique",
+            "EN" : "Epic"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/lindinium/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/lindinium/tab/refineries/",
+        "needed refining" : true
+    },
+    "Ouratite" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Aberdeen",
+                    "Arial",
+                    "Hurston"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [],
+                "planettes" : []
+            },
+            "Nyx" : {
+                "asteroides" : [
+                    "Yela Ring"
+                ],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "3370",
+            "2Cluster" : "6740",
+            "3Cluster" : "10110"
+        },
+        "Raryty" : {
+            "FR" : "Épique",
+            "EN" : "Epic"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/ouratite/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/ouratite/tab/refineries/",
+        "needed refining" : false
+    },
+    "Quantanium" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "Aaron Halo",
+                    "ARC-L1",
+                    "ARC-L2",
+                    "ARC-L3",
+                    "ARC-L4",
+                    "ARC-L5",
+                    "CRU-L1",
+                    "CRU-L2",
+                    "CRU-L3",
+                    "CRU-L4",
+                    "CRU-L5",
+                    "HUR-L1",
+                    "HUR-L2",
+                    "HUR-L3",
+                    "HUR-L4",
+                    "HUR-L5",
+                    "MIC-L1",
+                    "MIC-L2",
+                    "MIC-L3",
+                    "MIC-L4",
+                    "MIC-L5"
+                ],
+                "planettes" : [
+                    "Arial",
+                    "Aberdeen",
+                    "Magda",
+                    "Ita",
+                    "Cellin",
+                    "Daymar",
+                    "Yela",
+                    "Lyria",
+                    "Calliope",
+                    "Clio",
+                    "Euterpe",
+                    "Hurston",
+                    "ArcCorp",
+                    "MicroTech"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [],
+                "planettes" : []
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "3170",
+            "2Cluster" : "6340"
+        },
+        "Raryty" : {
+            "FR" : "Légendaire",
+            "EN" : "Legendary"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/quantanium/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/quantanium/tab/refineries/",
+        "needed refining" : true
+    },
+    "Quartz" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Cellin",
+                    "Daymar",
+                    "Yela"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : [
+                    "Bloom"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "4210",
+            "2Cluster" : "8420",
+            "3Cluster" : "12630",
+            "4Cluster" : "16840",
+            "5Cluster" : "21050",
+            "6Cluster" : "25260"
+        },
+        "Raryty" : {
+            "FR" : "Commun",
+            "EN" : "Common"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/quartz/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/quartz/tab/refineries/",
+        "needed refining" : true
+    },
+    "Riccite" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [],
+                "planettes" : []
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Akiro Cluster",
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : [
+                    "Adir",
+                    "Bloom",
+                    "Ignis",
+                    "Terminus",
+                    "Vatra"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "3385",
+            "2Cluster" : "6770",
+            "3Cluster" : "10155"
+        },
+        "Raryty" : {
+            "FR" : "Épique",
+            "EN" : "Epic"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/riccite/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/riccite/tab/refineries/",
+        "needed refining" : false
+    },
+    "Sadaryx" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [],
+                "planettes" : []
+            },
+            "Pyro" : {
+                "asteroides" : [],
+                "planettes" : []
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "QV Breaker Stations"
+                ]
+            }
+        },
+        "Mining Method" : "Hand",
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/sadaryx/tab/locations_buying/",
+        "needed refining" : false
+    },
+    "Savrilium" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [],
+                "planettes" : []
+            },
+            "Pyro" : {
+                "asteroides" : [],
+                "planettes" : []
+            },
+            "Nyx" : {
+                "asteroides" : [
+                    "Glaciem Ring",
+                    "Keeger Belt"
+                ],
+                "planettes" : [
+                    "QV Breaker Stations"
+                ]
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "3200",
+            "2Cluster" : "6400"
+        },
+        "Raryty" : {
+            "FR" : "Légendaire",
+            "EN" : "Legendary"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/savrilium/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/savrilium/tab/refineries/",
+        "needed refining" : true
+    },
+    "Silicon" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "Aaron Halo",
+                    "Akiro Cluster"
+                ],
+                "planettes" : [
+                    "Daymar",
+                    "Yela"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : [
+                    "Fairo",
+                    "Ignis",
+                    "Vatra"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "4255",
+            "2Cluster" : "8510",
+            "3Cluster" : "12765",
+            "4Cluster" : "17020",
+            "5Cluster" : "21275",
+            "6Cluster" : "25530"
+        },
+        "Raryty" : {
+            "FR" : "Commun",
+            "EN" : "Common"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/silicon/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/silicon/tab/refineries/",
+        "needed refining" : true
+    },
+    "Stileron" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "Akiro Cluster"
+                ],
+                "planettes" : []
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Akiro Cluster",
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : [
+                    "Pyro I",
+                    "Monox",
+                    "Bloom",
+                    "Pyro IV",
+                    "Terminus"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "3185",
+            "2Cluster" : "6370"
+        },
+        "Raryty" : {
+            "FR" : "Légendaire",
+            "EN" : "Legendary"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/stileron/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/stileron/tab/refineries/",
+        "needed refining" : false
+    },
+    "Taranite" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "ARC-L1",
+                    "ARC-L2",
+                    "ARC-L4",
+                    "HUR-L2"
+                ],
+                "planettes" : [
+                    "Cellin",
+                    "Clio",
+                    "Euterpe",
+                    "Yela"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : []
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "3555",
+            "2Cluster" : "7110",
+            "3Cluster" : "10665",
+            "4Cluster" : "14220"
+        },
+        "Raryty" : {
+            "FR" : "Rare",
+            "EN" : "Rare"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/taranite/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/taranite/tab/refineries/",
+        "needed refining" : true
+    },
+    "Tin" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [],
+                "planettes" : [
+                    "Arial",
+                    "Hurston",
+                    "Ita"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : [
+                    "Ignis",
+                    "Monox",
+                    "Pyro I"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "4195",
+            "2Cluster" : "8390",
+            "3Cluster" : "12585",
+            "4Cluster" : "16780",
+            "5Cluster" : "20975",
+            "6Cluster" : "25170"
+        },
+        "Raryty" : {
+            "FR" : "Commun",
+            "EN" : "Common"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/tin/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/tin/tab/refineries/",
+        "needed refining" : true
+    },
+    "Titanium" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "Aaron Halo",
+                    "CRU-L1",
+                    "CRU-L2",
+                    "HUR-L3"
+                ],
+                "planettes" : [
+                    "Aberdeen",
+                    "Daymar",
+                    "Magda"
+                ]
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : [
+                    "Terminus"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [
+                    "Yela Ring"
+                ],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "3855",
+            "2Cluster" : "7710",
+            "3Cluster" : "11565",
+            "4Cluster" : "15420"
+        },
+        "Raryty" : {
+            "FR" : "Rare",
+            "EN" : "Rare"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/titanium/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/titanium/tab/refineries/",
+        "needed refining" : true
+    },
+    "Torite" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "Akiro Cluster",
+                    "CRU-L3",
+                    "MIC-L1",
+                    "MIC-L2",
+                    "MIC-L5"
+                ],
+                "planettes" : []
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Akiro Cluster",
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : []
+            },
+            "Nyx" : {
+                "asteroides" : [
+                    "Glaciem Ring",
+                    "Keeger Belt",
+                    "QV Breaker Stations"
+                ],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "3900",
+            "2Cluster" : "7800",
+            "3Cluster" : "11700",
+            "4Cluster" : "15600",
+            "5Cluster" : "19500"
+        },
+        "Raryty" : {
+            "FR" : "Inhabituel",
+            "EN" : "Uncommon"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/torite/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/torite/tab/refineries/",
+        "needed refining" : true
+    },
+    "Tungsten" : {
+        "zones" : {
+            "Stanton" : {
+                "asteroides" : [
+                    "ARC-L1",
+                    "ARC-L2",
+                    "ARC-L4",
+                    "HUR-L2"
+                ],
+                "planettes" : []
+            },
+            "Pyro" : {
+                "asteroides" : [
+                    "Pyro Asteroid Clusters"
+                ],
+                "planettes" : [
+                    "Adir",
+                    "Fairo"
+                ]
+            },
+            "Nyx" : {
+                "asteroides" : [],
+                "planettes" : []
+            }
+        },
+        "Mining Method" : "Ship",
+        "Radar" : {
+            "1Cluster" : "3870",
+            "2Cluster" : "7740",
+            "3Cluster" : "11610",
+            "4Cluster" : "15480",
+            "5Cluster" : "19350"
+        },
+        "Raryty" : {
+            "FR" : "Inhabituel",
+            "EN" : "Uncommon"
+        },
+        "SellingLocation" : "https://uexcorp.space/commodities/info/name/tungsten/tab/locations_buying/",
+        "refineLocation" : "https://uexcorp.space/commodities/info/name/tungsten/tab/refineries/",
+        "needed refining" : true
+    }
+}

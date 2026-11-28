@@ -1,0 +1,279 @@
+{
+    "stations": {
+        "Arc-L1": {
+            "name": "Wide Forest Station",
+            "yields": {
+                "Quantanium": 3,
+                "Gold": 7,
+                "Borase": 2,
+                "Bexalite": 2,
+                "Taranite": -6,
+                "Beryl": 7,
+                "Titanium": 5,
+                "Quartz": 11,
+                "Hephaestanite": -4,
+                "Copper": 6,
+                "Aluminum": -5,
+                "Corundum": -4,
+                "Iron": 1
+            }
+        },
+        "Arc-L2": {
+            "name": "Lively Pathway Station",
+            "yields": {
+                "Quantanium": 3,
+                "Gold": 7,
+                "Borase": 2,
+                "Bexalite": 2,
+                "Taranite": -6,
+                "Tungsten": -6,
+                "Titanium": 3,
+                "Hephaestanite": -8,
+                "Corundum": -3
+            }
+        },
+        "Arc-L4": {
+            "name": "Faint Glen Station",
+            "yields": {
+                "Gold": -4,
+                "Bexalite": -6,
+                "Beryl": -4,
+                "Tungsten": -5,
+                "Agricium": -4,
+                "Titanium": -2,
+                "Quartz": -2,
+                "Hephaestanite": -5,
+                "Copper": -4,
+                "Aluminum": -3,
+                "Corundum": -9
+            }
+        },
+        "Cru-L1": {
+            "name": "Ambitious Dream Station",
+            "yields": {
+                "Gold": -6,
+                "Bexalite": -6,
+                "Taranite": 5,
+                "Beryl": 7,
+                "Tungsten": 2,
+                "Agricium": -8,
+                "Laranite": -8,
+                "Quartz": -2,
+                "Hephaestanite": -2,
+                "Corundum": 7,
+                "Iron": 2
+            }
+        },
+        "Hur-L1": {
+            "name": "Green Glade Station",
+            "yields": {
+                "Quantanium": 2,
+                "Gold": -3,
+                "Borase": 1,
+                "Taranite": -3,
+                "Tungsten": 4,
+                "Agricium": -8,
+                "Laranite": 2,
+                "Corundum": -5,
+                "Iron": -5
+            }
+        },
+        "Hur-L2": {
+            "name": "Faithful Dream Station",
+            "yields": {
+                "Quantanium": 2,
+                "Gold": 1,
+                "Borase": 1,
+                "Taranite": -3,
+                "Beryl": 1,
+                "Agricium": -2,
+                "Laranite": -1,
+                "Corundum": 1
+            }
+        },
+        "Mic-L1": {
+            "name": "Shallow Frontier Station",
+            "yields": {
+                "Quantanium": 1,
+                "Gold": 1,
+                "Beryl": -6,
+                "Agricium": 8,
+                "Laranite": 2,
+                "Copper": 4,
+                "Aluminum": 7,
+                "Corundum": 2,
+                "Quartz": -3
+            }
+        },
+        "Mic-L2": {
+            "name": "Long Forest Station",
+            "yields": {
+                "Quantanium": 1,
+                "Gold": 9,
+                "Borase": -3,
+                "Beryl": -8,
+                "Tungsten": 9,
+                "Agricium": -1,
+                "Titanium": 6,
+                "Copper": 2,
+                "Aluminum": -5,
+                "Quartz": -5
+            }
+        },
+        "Mic-L5": {
+            "name": "Modern Icarus Station",
+            "yields": {
+                "Savrilium": 6,
+                "Lindinium": 7,
+                "Gold": -6,
+                "Borase": 9,
+                "Bexalite": 12,
+                "Beryl": 7,
+                "Titanium": 13,
+                "Torite": 8,
+                "Hephaestanite": 8,
+                "Copper": 9,
+                "Corundum": 6,
+                "Iron": 8,
+                "Silicon": 6
+            }
+        },
+        "ST-PYR": {
+            "name": "Pyro Gateway",
+            "yields": {
+                "Beryl": 7,
+                "Tungsten": 2,
+                "Agricium": -8,
+                "Laranite": -8,
+                "Titanium": -1,
+                "Hephaestanite": -2,
+                "Corundum": 7,
+                "Iron": 2,
+                "Quartz": -3
+            }
+        },
+        "ST-TER": {
+            "name": "Terra Gateway",
+            "yields": {
+                "Gold": 1,
+                "Agricium": 8,
+                "Laranite": 2,
+                "Beryl": -6,
+                "Aluminum": 7,
+                "Corundum": 2,
+                "Iron": 2,
+                "Quartz": -3
+            }
+        },
+        "Pyro-Checkmate": {
+            "name": "Checkmate Station",
+            "yields": {
+                "Quantanium": 2,
+                "Gold": -3,
+                "Borase": 1,
+                "Bexalite": -2,
+                "Tungsten": 4,
+                "Agricium": -8,
+                "Laranite": 2,
+                "Titanium": -1,
+                "Aluminum": -4,
+                "Corundum": -5,
+                "Iron": -5
+            }
+        },
+        "Pyro-Orbituary": {
+            "name": "Orbituary Station",
+            "yields": {
+                "Quantanium": 2,
+                "Gold": -3,
+                "Borase": 1,
+                "Bexalite": -2,
+                "Tungsten": 4,
+                "Agricium": -8,
+                "Laranite": 2,
+                "Aluminum": -4,
+                "Corundum": -5,
+                "Iron": -5
+            }
+        },
+        "Pyro-Ruin": {
+            "name": "Ruin Station",
+            "yields": {
+                "Quantanium": 2,
+                "Gold": -3,
+                "Borase": 1,
+                "Bexalite": -2,
+                "Tungsten": 4,
+                "Agricium": -8,
+                "Laranite": 2,
+                "Aluminum": -4,
+                "Corundum": -5,
+                "Iron": -5
+            }
+        },
+        "PYR-ST": {
+            "name": "Stanton Gateway",
+            "yields": {
+                "Quantanium": 2,
+                "Gold": -3,
+                "Borase": 1,
+                "Bexalite": -2,
+                "Tungsten": 4,
+                "Agricium": -8,
+                "Laranite": 2,
+                "Aluminum": -4,
+                "Corundum": -5,
+                "Iron": -5
+            }
+        },
+        "Levski": {
+            "name": "Levski Station",
+            "yields": {
+                "Quantanium": 8,
+                "Savrilium": 8,
+                "Riccite": 8,
+                "Lindinium": 5,
+                "Gold": 8,
+                "Borase": 8,
+                "Bexalite": 8,
+                "Taranite": 9,
+                "Beryl": 8,
+                "Tungsten": 8,
+                "Agricium": 8,
+                "Laranite": 4,
+                "Titanium": 1,
+                "Torite": 8,
+                "Ice": 1,
+                "Quartz": 10,
+                "Hephaestanite": 8,
+                "Copper": 8,
+                "Tin": 8,
+                "Aluminum": 8,
+                "Corundum": 5,
+                "Iron": 7,
+                "Silicon": 8
+            }
+        },
+        "NYX-ST": {
+            "name": "Stanton Gateway",
+            "yields": {
+                "Quantanium": 3,
+                "Gold": -3,
+                "Borase": 1,
+                "Bexalite": -2,
+                "Taranite": -6,
+                "Beryl": 7,
+                "Tungsten": 4,
+                "Agricium": -8,
+                "Laranite": -2,
+                "Titanium": 5,
+                "Quartz": 11,
+                "Hephaestanite": -4,
+                "Copper": -5,
+                "Aluminum": -5,
+                "Corundum": -4,
+                "Iron": 1
+            }
+        }
+    }
+}
