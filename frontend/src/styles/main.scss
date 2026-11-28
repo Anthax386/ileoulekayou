@@ -239,6 +239,28 @@ h2 em {
   opacity:.18;
   transform:rotate(25deg)
 }
+.beta-notice {
+  display:flex;
+  align-items:baseline;
+  gap:14px;
+  margin-bottom:18px;
+  padding:14px 18px;
+  border:1px solid rgba($orange,.45);
+  border-left:3px solid $orange;
+  background:rgba($orange,.06);
+}
+.beta-notice strong {
+  flex:0 0 auto;
+  color:$orange;
+  font:700 12px 'Rajdhani';
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+.beta-notice p {
+  color:$muted;
+  font-size:12px;
+  line-height:1.5;
+}
 .stats-grid {
   display:grid;
   grid-template-columns:repeat(3,1fr);
