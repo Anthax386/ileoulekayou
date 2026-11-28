@@ -9,6 +9,7 @@ const stats = [
 
 <template>
   <section class="page dashboard-page">
+    <aside class="beta-notice"><strong>{{ translate('disclaimerTitle') || 'Application en bêta test' }}</strong><p>{{ translate('disclaimerBody') || 'Les données présentées peuvent être incomplètes ou incorrectes. Vérifie toujours les informations en jeu et partage tes retours pour nous aider à améliorer l’outil.' }}</p></aside>
     <div class="hero"><div><span class="eyebrow">{{ translate('center') }}</span><h2>{{ translate('prepareStart') }}<br /><em>{{ translate('prepareEnd') }}</em></h2><p>{{ translate('explore') }}</p></div><div class="hero-orbit">◈</div></div>
     <div class="stats-grid"><article v-for="stat in stats" :key="stat.key" class="stat-card" :class="`stat-${stat.tone}`"><strong>{{ stat.value }}</strong><span>{{ translate(stat.key as any) }}</span></article></div>
     <div class="section-heading"><div><span class="eyebrow">{{ translate('quickAccess') }}</span><h3>{{ translate('minerTools') }}</h3></div></div>
