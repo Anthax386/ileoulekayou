@@ -12,8 +12,8 @@ const stats = [
 <template>
   <section class="page dashboard-page">
     <div class="beta-notice">
-      <strong>{{ translate('center') }}</strong>
-      <p>{{ translate('explore') }}</p>
+      <strong>{{ translate('disclaimerTitle') }}</strong>
+      <p>{{ translate('disclaimerBody') }}</p>
     </div>
     <div class="hero">
       <div>
