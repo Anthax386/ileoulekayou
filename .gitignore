@@ -8,8 +8,7 @@ frontend/vite.config.d.ts
 V1/
 tools/
 libs/
-libs/foundry/
-libs/foundry/records/
+data/
 
 .env
 .env.*
