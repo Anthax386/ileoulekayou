@@ -6,6 +6,10 @@ frontend/vite.config.js
 frontend/vite.config.d.ts
 
 V1/
+tools/
+libs/
+libs/foundry/
+libs/foundry/records/
 
 .env
 .env.*
